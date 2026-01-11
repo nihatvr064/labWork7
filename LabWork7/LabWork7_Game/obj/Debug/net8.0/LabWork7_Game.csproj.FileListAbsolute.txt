@@ -1,0 +1,14 @@
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\bin\Debug\net8.0\LabWork7_Game.exe
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\bin\Debug\net8.0\LabWork7_Game.deps.json
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\bin\Debug\net8.0\LabWork7_Game.runtimeconfig.json
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\bin\Debug\net8.0\LabWork7_Game.dll
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\bin\Debug\net8.0\LabWork7_Game.pdb
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\obj\Debug\net8.0\LabWork7_Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\obj\Debug\net8.0\LabWork7_Game.AssemblyInfoInputs.cache
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\obj\Debug\net8.0\LabWork7_Game.AssemblyInfo.cs
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\obj\Debug\net8.0\LabWork7_Game.csproj.CoreCompileInputs.cache
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\obj\Debug\net8.0\LabWork7_Game.dll
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\obj\Debug\net8.0\refint\LabWork7_Game.dll
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\obj\Debug\net8.0\LabWork7_Game.pdb
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\obj\Debug\net8.0\LabWork7_Game.genruntimeconfig.cache
+C:\Users\nihat\source\repos\LabWork7\LabWork7_Game\obj\Debug\net8.0\ref\LabWork7_Game.dll
